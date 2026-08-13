@@ -1,0 +1,73 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  font: 18px/145% system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+}
+
+/* FULLSCREEN */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* APP CENTRADA */
+.app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* 👈 todo centrado base */
+}
+
+/* CONTENEDOR */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* 🧠 CENTRADO TOTAL DE TEXTOS */
+h1, h2, h3 {
+  text-align: center;
+}
+
+/* SUBTÍTULOS (p) */
+p {
+  text-align: center;
+  margin: 0;
+}
+
+/* ÍTEMS */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  text-align: center;
+}
+
+
+
+
